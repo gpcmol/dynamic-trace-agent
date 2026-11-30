@@ -2,7 +2,7 @@
 # dta-example-app/scripts/build.sh, or from the repository root after `mvn -DskipTests package`:
 #   docker build -f dta-example-app/Dockerfile -t dynamic-trace-app:latest .
 # Pinned to an exact Temurin patch release (25 LTS).
-FROM eclipse-temurin:25.0.5.1_2-jre
+FROM eclipse-temurin:27.0.1.1_4-jre
 COPY dta-example-app/target/garage.jar /app/garage.jar
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "/app/garage.jar"]
